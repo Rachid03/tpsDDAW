@@ -1,0 +1,12 @@
+# Environnement virtuel
+.venv/
+venv/
+myenv/
+
+# Fichiers Python compilés
+__pycache__/
+*.py[cod]
+*$py.class
+
+.idea/
+.vscode/
